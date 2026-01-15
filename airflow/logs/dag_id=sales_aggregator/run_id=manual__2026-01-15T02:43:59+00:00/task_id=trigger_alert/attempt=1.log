@@ -1,0 +1,40 @@
+{"timestamp":"2026-01-15T02:44:15.723524Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-01-15T02:44:15.724304Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/main.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-01-15T02:44:16.037002Z","level":"warning","event":"The `airflow.decorators.dag` attribute is deprecated. Please use `'airflow.sdk.dag'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/main.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-01-15T02:44:16.037213Z","level":"warning","event":"The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/main.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-01-15T02:44:16.037308Z","level":"warning","event":"The `airflow.sensors.filesystem.FileSensor` attribute is deprecated. Please use `'airflow.providers.standard.sensors.filesystem.FileSensor'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/main.py","lineno":7,"logger":"py.warnings"}
+{"timestamp":"2026-01-15T02:44:16.091015Z","level":"error","event":"[ALERT] Low Stock! Product: NexGen Microphone Mini (ID: 4), Current Stock: 0","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.091604Z","level":"error","event":"[ALERT] Low Stock! Product: UltraLink Mouse (ID: 15), Current Stock: 0","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.091886Z","level":"info","event":"[ALERT] Low Stock! Product: NexGen Microphone Mini (ID: 4), Current Stock: 0","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.091995Z","level":"info","event":"[ALERT] Low Stock! Product: UltraLink Mouse (ID: 15), Current Stock: 0","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.092090Z","level":"info","event":"[ALERT] Low Stock! Product: Digital+ Webcam (ID: 18), Current Stock: 0","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.091761Z","level":"error","event":"[ALERT] Low Stock! Product: Digital+ Webcam (ID: 18), Current Stock: 0","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.091895Z","level":"error","event":"[ALERT] Low Stock! Product: EliteCore Laptop (ID: 20), Current Stock: 9","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092024Z","level":"error","event":"[ALERT] Low Stock! Product: UltraLink Graphics Card (ID: 21), Current Stock: 5","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092634Z","level":"info","event":"[ALERT] Low Stock! Product: EliteCore Laptop (ID: 20), Current Stock: 9","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.092730Z","level":"info","event":"[ALERT] Low Stock! Product: UltraLink Graphics Card (ID: 21), Current Stock: 5","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.092840Z","level":"info","event":"[ALERT] Low Stock! Product: Digital+ Laptop Lite (ID: 27), Current Stock: 0","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.092957Z","level":"info","event":"[ALERT] Low Stock! Product: Digital+ USB Cable (ID: 30), Current Stock: 9","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.093057Z","level":"info","event":"[ALERT] Low Stock! Product: SmartGear RAM Module (ID: 37), Current Stock: 0","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.092128Z","level":"error","event":"[ALERT] Low Stock! Product: Digital+ Laptop Lite (ID: 27), Current Stock: 0","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092318Z","level":"error","event":"[ALERT] Low Stock! Product: Digital+ USB Cable (ID: 30), Current Stock: 9","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092469Z","level":"error","event":"[ALERT] Low Stock! Product: SmartGear RAM Module (ID: 37), Current Stock: 0","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092550Z","level":"error","event":"[ALERT] Low Stock! Product: UltraLink Monitor (ID: 39), Current Stock: 5","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092595Z","level":"error","event":"[ALERT] Low Stock! Product: SmartGear Monitor (ID: 40), Current Stock: 4","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092631Z","level":"error","event":"[ALERT] Low Stock! Product: TechPro Microphone (ID: 45), Current Stock: 0","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092664Z","level":"error","event":"[ALERT] Low Stock! Product: NexGen Mouse Mini (ID: 47), Current Stock: 0","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092696Z","level":"error","event":"[ALERT] Low Stock! Product: EliteCore Laptop Mini (ID: 48), Current Stock: 0","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092729Z","level":"error","event":"[ALERT] Low Stock! Product: Digital+ Webcam Plus (ID: 52), Current Stock: 6","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092763Z","level":"error","event":"[ALERT] Low Stock! Product: SmartGear Tablet (ID: 62), Current Stock: 6","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092803Z","level":"error","event":"[ALERT] Low Stock! Product: ProMax Tablet (ID: 81), Current Stock: 9","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.092834Z","level":"error","event":"[ALERT] Low Stock! Product: NexGen Webcam (ID: 99), Current Stock: 0","logger":"root","filename":"main.py","lineno":131}
+{"timestamp":"2026-01-15T02:44:16.093544Z","level":"info","event":"[ALERT] Low Stock! Product: UltraLink Monitor (ID: 39), Current Stock: 5","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.093654Z","level":"info","event":"[ALERT] Low Stock! Product: SmartGear Monitor (ID: 40), Current Stock: 4","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.093808Z","level":"info","event":"[ALERT] Low Stock! Product: TechPro Microphone (ID: 45), Current Stock: 0","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.093949Z","level":"info","event":"[ALERT] Low Stock! Product: NexGen Mouse Mini (ID: 47), Current Stock: 0","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.094027Z","level":"info","event":"[ALERT] Low Stock! Product: EliteCore Laptop Mini (ID: 48), Current Stock: 0","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.094129Z","level":"info","event":"[ALERT] Low Stock! Product: Digital+ Webcam Plus (ID: 52), Current Stock: 6","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.094193Z","level":"info","event":"[ALERT] Low Stock! Product: SmartGear Tablet (ID: 62), Current Stock: 6","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.094221Z","level":"info","event":"[ALERT] Low Stock! Product: ProMax Tablet (ID: 81), Current Stock: 9","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.094245Z","level":"info","event":"[ALERT] Low Stock! Product: NexGen Webcam (ID: 99), Current Stock: 0","logger":"task.stdout"}
+{"timestamp":"2026-01-15T02:44:16.093656Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":216}
